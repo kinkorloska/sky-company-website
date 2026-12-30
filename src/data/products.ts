@@ -21,17 +21,17 @@ export const WORK_TYPE_LABELS: Record<WorkType, string> = {
 
 export const BITUMEN_PRODUCTS: BitumenProduct[] = [
   {
-    id: 'bnd-60-90',
-    code: 'БНД 60/90',
-    name: 'Бітум нафтовий дорожній в’язкий БНД 60/90',
-    shortName: 'Дорожній БНД 60/90',
+    id: 'bnd-50-70',
+    code: 'БНД 50/70',
+    name: 'Бітум нафтовий дорожній в’язкий БНД 50/70',
+    shortName: 'Дорожній БНД 50/70',
     category: 'road',
     categoryLabel: 'Дорожні бітуми',
     standard: 'ДСТУ 4044:2019',
     pricePerTonUAH: 26800,
     minOrderTons: 5,
-    penetration: '61–90 (0,1 мм)',
-    softeningPoint: '≥ 47 °C',
+    penetration: '51–70 (0,1 мм)',
+    softeningPoint: '46–54 °C',
     ductility: '≥ 55 см',
     packagingOptions: ['bulk', 'drums'],
     applications: [
@@ -40,10 +40,10 @@ export const BITUMEN_PRODUCTS: BitumenProduct[] = [
       'Улаштування верхніх та нижніх шарів асфальтобетону',
     ],
     summary:
-      'Універсальна марка дорожнього в’язкого бітуму з оптимальним балансом теплостійкості та тріщиностійкості для кліматичних умов України.',
+      'Універсальна марка дорожнього в’язкого бітуму за ДСТУ 4044:2019 з оптимальним балансом теплостійкості та тріщиностійкості для кліматичних умов України.',
     specs: [
-      { label: 'Пенетрація при 25 °C', value: '61–90', unit: '0,1 мм' },
-      { label: 'Температура розм’якшення (КіК)', value: 'не нижче 47', unit: '°C' },
+      { label: 'Пенетрація при 25 °C', value: '51–70', unit: '0,1 мм' },
+      { label: 'Температура розм’якшення (КіК)', value: '46–54', unit: '°C' },
       { label: 'Дуктильність при 25 °C', value: 'не менше 55', unit: 'см' },
       { label: 'Температура крихкості за Фраасом', value: 'не вище −15', unit: '°C' },
       { label: 'Температура спалаху у відкритому тиглі', value: 'не нижче 230', unit: '°C' },
