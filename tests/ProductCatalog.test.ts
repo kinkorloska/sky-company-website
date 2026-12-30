@@ -7,7 +7,7 @@ describe('ProductCatalog', () => {
   it('повертає повний перелік сертифікованої продукції (7 марок)', () => {
     const items = catalog.getAll();
     expect(items).toHaveLength(7);
-    expect(items.some((p) => p.code === 'БНД 60/90')).toBe(true);
+    expect(items.some((p) => p.code === 'БНД 50/70')).toBe(true);
   });
 
   it('знаходить продукцію за ідентифікатором або повертає undefined', () => {

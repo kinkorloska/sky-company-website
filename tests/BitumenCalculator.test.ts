@@ -33,7 +33,7 @@ describe('BitumenCalculator', () => {
 
   it('виконує повний розрахунок вартості з урахуванням знижки, фасування, доставки та ПДВ', () => {
     const result = calculator.calculate({
-      productId: 'bnd-60-90',
+      productId: 'bnd-50-70',
       mode: 'tonnage',
       tons: 24,
       packaging: 'bulk',
@@ -70,7 +70,7 @@ describe('BitumenCalculator', () => {
 
   it('повертає ідентичну суму у режимі площі та при перенесенні тоннажу у заявку', () => {
     const byArea = calculator.calculate({
-      productId: 'bnd-60-90',
+      productId: 'bnd-50-70',
       mode: 'area',
       areaSqm: 2500,
       thicknessMm: 50,

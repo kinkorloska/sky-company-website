@@ -11,7 +11,7 @@ describe('OrderFormValidator', () => {
       edrpou: '40388327',
       phone: '+38 (066) 285-54-53',
       email: 'zakupki@shlyahbud.ua',
-      productId: 'bnd-60-90',
+      productId: 'bnd-50-70',
       tons: 24,
       packaging: 'bulk',
       deliveryDistanceKm: 120,
@@ -30,8 +30,8 @@ describe('OrderFormValidator', () => {
       edrpou: '1234',
       phone: '12345',
       email: 'invalid-email',
-      productId: 'bnd-60-90',
-      tons: 2, // мінімум 5 т для БНД 60/90
+      productId: 'bnd-50-70',
+      tons: 2, // мінімум 5 т для БНД 50/70
       packaging: 'bigbags', // недоступне фасування
       deliveryDistanceKm: 2500, // понад 1500 км
       includeVat: false,
